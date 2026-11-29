@@ -4,8 +4,8 @@ class Citools < Formula
   desc 'Continuous Integration tools'
   homepage 'https://github.com/Cloud-Officer/ci-tools'
   url 'https://github.com/Cloud-Officer/ci-tools.git',
-      tag: '1.12.1',
-      revision: 'f7101d120b601ee10fd702df27be2636a7bea404'
+      tag: '1.13.0',
+      revision: '93d2a2aff4230dc3250b355f2233a3961f86b356'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/ci-tools.git'
 
@@ -77,6 +77,11 @@ class Citools < Formula
   resource 'aws-sdk-lambda' do
     url 'https://rubygems.org/gems/aws-sdk-lambda-1.216.0.gem'
     sha256 '0289f94345a4b57a9b44efb7f84d840facc5ab8203169866c8dea189793ca9bc'
+  end
+
+  resource 'aws-sdk-sns' do
+    url 'https://rubygems.org/gems/aws-sdk-sns-1.133.0.gem'
+    sha256 '69a02ae093fe524847726a32c50c4c43a780272913d0dd0d0a2a5f31be17efc2'
   end
 
   resource 'aws-sdk-ssm' do
