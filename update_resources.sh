@@ -149,6 +149,36 @@ update_formula_tag() {
   echo "Updated ${file} with tag ${new_tag} (revision ${new_revision})"
 }
 
+resolve_base_tag() {
+  local current_tag=$1
+  local dir=$2
+  local remote_tags base_tag
+
+  if ! remote_tags=$(git -C "${dir}" ls-remote --tags --refs origin); then
+    echo "fatal: cannot list the tags on origin for ${dir}" >&2
+    exit 1
+  fi
+
+  base_tag=$(
+    {
+      echo "${current_tag}"
+      sed -nE 's@^.*refs/tags/([0-9]+\.[0-9]+\.[0-9]+)$@\1@p' <<< "${remote_tags}"
+    } | sort -V | tail -n 1
+  )
+
+  if ! git -C "${dir}" fetch -q origin "refs/tags/${base_tag}:refs/tags/${base_tag}"; then
+    echo "fatal: cannot fetch tag ${base_tag} from origin in ${dir}" >&2
+    exit 1
+  fi
+
+  if ! git -C "${dir}" merge-base --is-ancestor "refs/tags/${base_tag}^{commit}" HEAD; then
+    echo "fatal: tag ${base_tag} in ${dir} is not an ancestor of HEAD" >&2
+    exit 1
+  fi
+
+  echo "${base_tag}"
+}
+
 # Function to check if source repo has commits newer than the latest tag
 has_commits_since_tag() {
   local tag=$1
@@ -271,9 +301,21 @@ create_and_push_tag() {
   local new_tag=$1
   local dir=$2
 
+  local remote_revision head_revision
+
   pushd "${dir}" >/dev/null
 
-  if git ls-remote --exit-code --tags origin "refs/tags/${new_tag}" >/dev/null 2>&1; then
+  # An annotated tag's peeled ^{} entry comes last and carries the commit.
+  remote_revision=$(git ls-remote origin "refs/tags/${new_tag}" "refs/tags/${new_tag}^{}" 2>/dev/null | awk 'END {print $1}')
+
+  if [ -n "${remote_revision}" ]; then
+    head_revision=$(git rev-parse HEAD)
+
+    if [ "${remote_revision}" != "${head_revision}" ]; then
+      echo "fatal: tag ${new_tag} already exists on origin in ${dir} at ${remote_revision}, not at HEAD ${head_revision}" >&2
+      exit 1
+    fi
+
     echo "Tag ${new_tag} already exists on origin in ${dir}, skipping tag creation"
     popd >/dev/null
     return
@@ -370,7 +412,7 @@ generate_resources() {
 process_formula() {
   local file=$1
   local dir="${cloud_officer_dir}/${files_to_dirs[${file}]}"
-  local current_tag new_tag temp_new_content_file
+  local current_tag base_tag new_tag temp_new_content_file
   local source_repo_has_changes=false
   local formula_has_changes=false
 
@@ -386,6 +428,8 @@ process_formula() {
   echo "Current tag in ${file}: ${current_tag}"
 
   preflight_source_repo "${dir}"
+
+  base_tag=$(resolve_base_tag "${current_tag}" "${dir}") || exit 1
 
   if has_commits_since_tag "${current_tag}" "${dir}"; then
     source_repo_has_changes=true
@@ -414,7 +458,12 @@ process_formula() {
 
   echo "Determining new version (formula_changes=${formula_has_changes}, source_changes=${source_repo_has_changes})..."
 
-  new_tag=$(determine_new_version "${current_tag}" "${dir}")
+  new_tag=$(determine_new_version "${base_tag}" "${dir}")
+
+  if [ -z "${new_tag}" ] && [ "${base_tag}" != "${current_tag}" ]; then
+    echo "Tag ${base_tag} on origin is already at HEAD"
+    new_tag=${base_tag}
+  fi
 
   if [ -z "${new_tag}" ]; then
     echo "✓ ${file} - no commits since ${current_tag}, skipping tag creation"

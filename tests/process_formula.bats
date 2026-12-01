@@ -94,6 +94,10 @@ upstream_commit() {
   git -C "${SOURCE}" reset -q --hard HEAD~1
 }
 
+upstream_tag() {
+  git -C "${SOURCE}" push -q origin "$(git -C "${SOURCE}" ls-remote origin refs/heads/master | cut -f1):refs/tags/$1"
+}
+
 remote_has_tag() {
   git -C "${SOURCE}" ls-remote --exit-code --tags origin "refs/tags/$1" >/dev/null 2>&1
 }
@@ -190,4 +194,73 @@ remote_has_tag() {
   [[ "$output" == *"unpushed commit(s)"* ]]
   run remote_has_tag 1.2.4
   [ "$status" -ne 0 ]
+}
+
+@test "a newer origin tag behind HEAD is the base of the bump" {
+  upstream_commit 'Fix a typo'
+  git -C "${SOURCE}" pull -q
+  upstream_tag 1.2.4
+  upstream_commit 'Fix another typo'
+  run process_formula soup.rb
+  [ "$status" -eq 0 ]
+  [[ "$output" == *"1.2.3 -> 1.2.5"* ]]
+  remote_has_tag 1.2.5
+  grep -q "tag: '1.2.5'" soup.rb
+  grep -q "revision: '$(git -C "${SOURCE}" ls-remote origin refs/heads/master | cut -f1)'" soup.rb
+}
+
+@test "a newer origin tag at HEAD is reused without creating a tag" {
+  upstream_commit 'Fix a typo'
+  upstream_tag 1.2.4
+  run process_formula soup.rb
+  [ "$status" -eq 0 ]
+  [[ "$output" == *"1.2.3 -> 1.2.4"* ]]
+  grep -q "tag: '1.2.4'" soup.rb
+  grep -q "revision: '$(git -C "${SOURCE}" rev-parse HEAD)'" soup.rb
+  run remote_has_tag 1.2.5
+  [ "$status" -ne 0 ]
+}
+
+@test "the highest origin tag is chosen by version order and non-semver tags are ignored" {
+  upstream_commit 'Fix a typo'
+  git -C "${SOURCE}" pull -q
+  upstream_tag 1.2.9
+  upstream_tag 1.2.10
+  upstream_tag 9.0.0-rc1
+  upstream_commit 'Fix another typo'
+  run process_formula soup.rb
+  [ "$status" -eq 0 ]
+  remote_has_tag 1.2.11
+  grep -q "tag: '1.2.11'" soup.rb
+}
+
+@test "a newer origin tag outside the default branch aborts and leaves the formula untouched" {
+  git -C "${SOURCE}" checkout -q -b hotfix
+  git -C "${SOURCE}" commit -q --allow-empty -m 'hotfix'
+  git -C "${SOURCE}" push -q origin HEAD:refs/tags/1.2.4
+  git -C "${SOURCE}" checkout -q master
+  upstream_commit 'Fix a typo'
+  run process_formula soup.rb
+  [ "$status" -ne 0 ]
+  [[ "$output" == *"not an ancestor of HEAD"* ]]
+  git -C "${TAP}" diff --quiet soup.rb
+}
+
+@test "a formula tag missing from origin aborts and leaves the formula untouched" {
+  git -C "${SOURCE}" push -q origin :refs/tags/1.2.3
+  run process_formula soup.rb
+  [ "$status" -ne 0 ]
+  [[ "$output" == *"cannot fetch tag 1.2.3"* ]]
+  git -C "${TAP}" diff --quiet soup.rb
+}
+
+@test "a computed tag that appears on origin behind HEAD aborts and keeps the pinned tag and revision" {
+  upstream_commit 'Fix a typo'
+  stub_claude PATCH
+  printf 'git -C "%s" push -q origin %s:refs/tags/1.2.4\n' "${SOURCE}" "${REVISION}" >> "${STUB_BIN}/claude"
+  run process_formula soup.rb
+  [ "$status" -ne 0 ]
+  [[ "$output" == *"not at HEAD"* ]]
+  grep -q "tag: '1.2.3'" soup.rb
+  grep -q "revision: '${REVISION}'" soup.rb
 }

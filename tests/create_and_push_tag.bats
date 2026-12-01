@@ -52,6 +52,25 @@ local_has_tag() {
   [[ "$output" == *"already exists on origin"* ]]
 }
 
+@test "a tag on the remote behind HEAD aborts and is left where it is" {
+  git -C "${REPO}" tag 1.5.0
+  git -C "${REPO}" push -q origin 1.5.0
+  tagged="$(git -C "${REPO}" rev-parse HEAD)"
+  git -C "${REPO}" commit -q --allow-empty -m 'newer'
+  run create_and_push_tag 1.5.0 "${REPO}"
+  [ "$status" -ne 0 ]
+  [[ "$output" == *"not at HEAD"* ]]
+  [ "$(git -C "${REPO}" ls-remote origin refs/tags/1.5.0 | awk '{print $1}')" = "${tagged}" ]
+}
+
+@test "an annotated tag on the remote at HEAD is skipped" {
+  git -C "${REPO}" tag -a -m 'release' 1.5.0
+  git -C "${REPO}" push -q origin 1.5.0
+  run create_and_push_tag 1.5.0 "${REPO}"
+  [ "$status" -eq 0 ]
+  [[ "$output" == *"already exists on origin"* ]]
+}
+
 @test "regression #148: a failed push rolls the local tag back" {
   git -C "${REPO}" remote set-url origin "${TEST_TMP}/nonexistent.git"
   run create_and_push_tag 2.0.0 "${REPO}"

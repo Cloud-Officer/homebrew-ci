@@ -131,8 +131,11 @@ The formulae are kept in sync with their upstream repositories by `update_resour
 
 For each formula the script regenerates the gem `resource` stanzas with `brew-resources`, and when the upstream
 repository has commits since the current tag, it derives the next MINOR or PATCH version from the upstream commit
-messages, creates and pushes that tag upstream, and rewrites the formula's `tag:` and `revision:`. Without new upstream
-commits, only the `resource` stanzas are updated.
+messages, creates and pushes that tag upstream, and rewrites the formula's `tag:` and `revision:`. The bump starts from
+the highest `x.y.z` tag on the upstream origin; when that tag is already at HEAD, the formula is updated to it and no
+tag is created. The script aborts when that tag is missing from origin or is not an ancestor of HEAD, or when the
+computed tag already exists on origin at another commit. Without new upstream commits, only the `resource` stanzas are
+updated.
 
 The script requires bash 4 or newer (`brew install bash`), the [GitHub CLI](https://cli.github.com/) and the
 [Claude Code CLI](https://docs.claude.com/en/docs/claude-code/overview), and expects the upstream repositories to be
