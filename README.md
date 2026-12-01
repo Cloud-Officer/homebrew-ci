@@ -129,9 +129,10 @@ The formulae are kept in sync with their upstream repositories by `update_resour
 ./update_resources.sh
 ```
 
-For each formula the script regenerates the gem `resource` stanzas with `brew-resources`, and when either those stanzas
-or the upstream repository changed since the current tag, it derives the next MINOR or PATCH version from the upstream
-commit messages, creates and pushes that tag upstream, and rewrites the formula's `tag:` and `revision:`.
+For each formula the script regenerates the gem `resource` stanzas with `brew-resources`, and when the upstream
+repository has commits since the current tag, it derives the next MINOR or PATCH version from the upstream commit
+messages, creates and pushes that tag upstream, and rewrites the formula's `tag:` and `revision:`. Without new upstream
+commits, only the `resource` stanzas are updated.
 
 The script requires bash 4 or newer (`brew install bash`), the [GitHub CLI](https://cli.github.com/) and the
 [Claude Code CLI](https://docs.claude.com/en/docs/claude-code/overview), and expects the upstream repositories to be
@@ -139,5 +140,5 @@ checked out in `~/Downloads/cloud-officer`, falling back to `../../cloud-officer
 Run it from the root of this repository, since the formula files are read and rewritten relative to the current
 directory; the gem resources are generated inside the `ci-tools`, `github-build` and `soup` checkouts in that
 directory.
-Each upstream repository must have no uncommitted changes and no open pull requests, and is pulled before it is
-checked.
+Each upstream repository must be on its default branch with no uncommitted changes, no unpushed commits and no open
+pull requests, and is pulled before its commits are checked.
