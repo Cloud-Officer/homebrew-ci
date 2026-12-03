@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.36.0',
-      revision: '615787fa4c5c0e13fda3a16b540c2b274ca2c8e2'
+      tag: '1.36.1',
+      revision: '1f5bd9d491c9ee3c9893a826b6913a4430cb5c53'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
@@ -27,8 +27,8 @@ class Githubbuild < Formula
   end
 
   resource 'psych' do
-    url 'https://rubygems.org/gems/psych-5.5.0.gem'
-    sha256 '4b245bbbd0f3238df8ccee766ebc1a6b062b10e4ee1d3284eb588739ba156a0a'
+    url 'https://rubygems.org/gems/psych-5.5.1.gem'
+    sha256 '11346963ea1b7c8d394b56fcbed087940589fe8d4cd4b99881c66532883577f3'
   end
 
   resource 'base64' do

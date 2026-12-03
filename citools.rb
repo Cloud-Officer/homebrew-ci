@@ -4,8 +4,8 @@ class Citools < Formula
   desc 'Continuous Integration tools'
   homepage 'https://github.com/Cloud-Officer/ci-tools'
   url 'https://github.com/Cloud-Officer/ci-tools.git',
-      tag: '1.13.3',
-      revision: '94b2847de9a713ff930863a096870ab2f5eb279a'
+      tag: '1.13.4',
+      revision: 'd6a53ec315206a9860d3b36bf7e957eb72aab39e'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/ci-tools.git'
 
@@ -30,8 +30,8 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-cloudformation' do
-    url 'https://rubygems.org/gems/aws-sdk-cloudformation-1.174.0.gem'
-    sha256 '3af3f2f963ce702f979b2969b67582466e56e7cc8c84ac284684dc573efed9de'
+    url 'https://rubygems.org/gems/aws-sdk-cloudformation-1.175.0.gem'
+    sha256 'fd9ce9ee1af854b537b83d389687779f6bbd9d71b7217f8367d2a87df7a1c94d'
   end
 
   resource 'aws-sdk-cloudfront' do
@@ -50,13 +50,13 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-core' do
-    url 'https://rubygems.org/gems/aws-sdk-core-3.272.0.gem'
-    sha256 'decc1b6385865ea0756bb3d5926e7cef4628d8ec2b76d6748fd71df50997590d'
+    url 'https://rubygems.org/gems/aws-sdk-core-3.273.0.gem'
+    sha256 '4b67314b0769612d551141c606e34a5b27e994a213f69e8c69b9e683f65f7558'
   end
 
   resource 'aws-sdk-ec2' do
-    url 'https://rubygems.org/gems/aws-sdk-ec2-1.674.0.gem'
-    sha256 'e636077d8276ccf477dd00f73306c4cd6c2fafd6c70615ccf1895797b908a3b6'
+    url 'https://rubygems.org/gems/aws-sdk-ec2-1.676.0.gem'
+    sha256 'c16a7d6846b5e3e871d5e9eccac3d7d2a639390735947715bdbae476e57f3ee9'
   end
 
   resource 'aws-sdk-elasticloadbalancingv2' do
@@ -65,8 +65,8 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-iam' do
-    url 'https://rubygems.org/gems/aws-sdk-iam-1.168.0.gem'
-    sha256 'd1f3142fbf329671fc74e0f020263a0b0bebc6d584961c915033ad47bf393e76'
+    url 'https://rubygems.org/gems/aws-sdk-iam-1.169.0.gem'
+    sha256 '82a38c887d8e2c2c674b11920f4315a7a29b7019d8d2c6fe670ffcb2b75176fe'
   end
 
   resource 'aws-sdk-kms' do
@@ -120,8 +120,8 @@ class Citools < Formula
   end
 
   resource 'aws-partitions' do
-    url 'https://rubygems.org/gems/aws-partitions-1.1312.0.gem'
-    sha256 '0847fdfb5063e37a8f06dbe99a3a14fc09a84f3c2aa65b3d2b913de075edc1fa'
+    url 'https://rubygems.org/gems/aws-partitions-1.1315.0.gem'
+    sha256 '8565ba6585aba982b1a81ff3903fa104fddb1da333cf7616be705bd221d021c7'
   end
 
   resource 'bigdecimal' do
