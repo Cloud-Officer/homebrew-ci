@@ -4,8 +4,8 @@ class Citools < Formula
   desc 'Continuous Integration tools'
   homepage 'https://github.com/Cloud-Officer/ci-tools'
   url 'https://github.com/Cloud-Officer/ci-tools.git',
-      tag: '1.13.4',
-      revision: 'd6a53ec315206a9860d3b36bf7e957eb72aab39e'
+      tag: '1.13.5',
+      revision: '37c4acb426cf59f47991ef8027d1f6b60bc3593b'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/ci-tools.git'
 
