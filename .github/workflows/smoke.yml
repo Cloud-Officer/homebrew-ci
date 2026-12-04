@@ -43,7 +43,7 @@ jobs:
         tap="$(brew --repository)/Library/Taps/cloud-officer/homebrew-ci"
         mkdir -p "$(dirname "${tap}")"
         ln -s "${GITHUB_WORKSPACE}" "${tap}"
-        brew tap | grep -qx cloud-officer/ci \
+        grep -qx cloud-officer/ci <<< "$(brew tap)" \
           || { echo "::error::working copy did not register as cloud-officer/ci"; exit 1; }
         brew trust cloud-officer/ci
     # `--except=style` runs every audit method while skipping the RuboCop cops.
@@ -82,7 +82,7 @@ jobs:
         tap="$(brew --repository)/Library/Taps/cloud-officer/homebrew-ci"
         mkdir -p "$(dirname "${tap}")"
         ln -s "${GITHUB_WORKSPACE}" "${tap}"
-        brew tap | grep -qx cloud-officer/ci \
+        grep -qx cloud-officer/ci <<< "$(brew tap)" \
           || { echo "::error::working copy did not register as cloud-officer/ci"; exit 1; }
         brew trust cloud-officer/ci
     - name: Audit
@@ -119,7 +119,7 @@ jobs:
         tap="$(brew --repository)/Library/Taps/cloud-officer/homebrew-ci"
         mkdir -p "$(dirname "${tap}")"
         ln -s "${GITHUB_WORKSPACE}" "${tap}"
-        brew tap | grep -qx cloud-officer/ci \
+        grep -qx cloud-officer/ci <<< "$(brew tap)" \
           || { echo "::error::working copy did not register as cloud-officer/ci"; exit 1; }
         brew trust cloud-officer/ci
     - name: Audit
