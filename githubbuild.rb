@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.36.2',
-      revision: '3e0fadc52ad076d988576d84b8c543f86760d317'
+      tag: '1.36.3',
+      revision: '4f43b28f8033a8a1dae33e970e0b85e5e0574dcc'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
