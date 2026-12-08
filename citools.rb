@@ -4,8 +4,8 @@ class Citools < Formula
   desc 'Continuous Integration tools'
   homepage 'https://github.com/Cloud-Officer/ci-tools'
   url 'https://github.com/Cloud-Officer/ci-tools.git',
-      tag: '1.14.0',
-      revision: '5f2cbc8266ce708a9efc1b140aca54c01146207c'
+      tag: '1.14.1',
+      revision: '4410e7ffba3a00e30c77d65772bdc7a47631a520'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/ci-tools.git'
 
@@ -130,8 +130,8 @@ class Citools < Formula
   end
 
   resource 'jmespath' do
-    url 'https://rubygems.org/gems/jmespath-1.6.2.gem'
-    sha256 '238d774a58723d6c090494c8879b5e9918c19485f7e840f2c1c7532cf84ebcb1'
+    url 'https://rubygems.org/gems/jmespath-1.7.0.gem'
+    sha256 'bc157b11bf3fd676b1156d64370f62c65d9d5a9b5dd827360957f42321d76ca7'
   end
 
   resource 'logger' do
