@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.37.0',
-      revision: '25e1dacb3bba5e4e2b9aa0ae068b5f32bf1abad0'
+      tag: '1.37.1',
+      revision: '917873da00b5bdf04becbccfea062fae3ab0074c'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
@@ -119,8 +119,8 @@ class Githubbuild < Formula
   on_linux do
     on_arm do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.1.0-aarch64-linux-gnu.gem'
-        sha256 '808dddc72def68e1a0463689414c97e0ba211938eddbab05387a4844aa2b3ec2'
+        url 'https://rubygems.org/gems/prism-2.2.0-aarch64-linux-gnu.gem'
+        sha256 '8b39a2c36d3bf2b377eddf9668bedbb814a40a7b753cc7f1eb2d59aa4dd23bfb'
       end
     end
   end
@@ -128,8 +128,8 @@ class Githubbuild < Formula
   on_macos do
     on_arm do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.1.0-arm64-darwin.gem'
-        sha256 '2d0c2e3e011cfd89c041940907d3ff3def379d7b0f2ba158d1d42238e8ad8afc'
+        url 'https://rubygems.org/gems/prism-2.2.0-arm64-darwin.gem'
+        sha256 'df4b99c09e5e5289c7208ac32fd2fa0b92a86abc921a216993374f21c17696dd'
       end
     end
   end
@@ -137,8 +137,8 @@ class Githubbuild < Formula
   on_macos do
     on_intel do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.1.0-x86_64-darwin.gem'
-        sha256 '6c645d8e6afc742956c7518220ce5106367727c4d9980ac9ab386d55004ddab4'
+        url 'https://rubygems.org/gems/prism-2.2.0-x86_64-darwin.gem'
+        sha256 '18459993aac1540c74ccc1972e59b8208fb0bda2b9f4e31b836b4d3c0527be17'
       end
     end
   end
@@ -146,8 +146,8 @@ class Githubbuild < Formula
   on_linux do
     on_intel do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.1.0-x86_64-linux-gnu.gem'
-        sha256 'b2b647afce09551e650b8bb3e2fc91d7d73d392a09534ca307ec0d619c33bfd4'
+        url 'https://rubygems.org/gems/prism-2.2.0-x86_64-linux-gnu.gem'
+        sha256 'be8d63b7769a6c0fe78a17768f42ac9d1a747cb138dc1ea2440c7216e7969eaf'
       end
     end
   end
