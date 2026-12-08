@@ -4,8 +4,8 @@ class Citools < Formula
   desc 'Continuous Integration tools'
   homepage 'https://github.com/Cloud-Officer/ci-tools'
   url 'https://github.com/Cloud-Officer/ci-tools.git',
-      tag: '1.13.6',
-      revision: 'a504d9218ceb8af2f88b9651827eec60ea2c7c7b'
+      tag: '1.14.0',
+      revision: '5f2cbc8266ce708a9efc1b140aca54c01146207c'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/ci-tools.git'
 
@@ -50,8 +50,8 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-core' do
-    url 'https://rubygems.org/gems/aws-sdk-core-3.274.0.gem'
-    sha256 '9f851298562ac5cfd5a20894327e6c41746718a19d2ba60a2dd8d8f93143a670'
+    url 'https://rubygems.org/gems/aws-sdk-core-3.275.0.gem'
+    sha256 'bed4b48407a74887253b860d4878e6e51b3af577d4d57152b19a9115c8991314'
   end
 
   resource 'aws-sdk-ec2' do
@@ -65,8 +65,8 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-iam' do
-    url 'https://rubygems.org/gems/aws-sdk-iam-1.170.0.gem'
-    sha256 'c03b13284b20eee820a986da9ae80a8c9d197262d3258d84af8d15fc65627464'
+    url 'https://rubygems.org/gems/aws-sdk-iam-1.171.0.gem'
+    sha256 'db47982b98c6f50d5b51cf0203755df06f815164a3b73f34de54a1abfa9800df'
   end
 
   resource 'aws-sdk-kms' do
@@ -120,8 +120,8 @@ class Citools < Formula
   end
 
   resource 'aws-partitions' do
-    url 'https://rubygems.org/gems/aws-partitions-1.1316.0.gem'
-    sha256 '93313e142d436c8f07c2962fb52acc2bcc02e7d090657a1ef60899c55252fb11'
+    url 'https://rubygems.org/gems/aws-partitions-1.1317.0.gem'
+    sha256 'e9194be4ab9bf4fbd38df0c784acba5c928d6cef89265db387ce110f773cd60b'
   end
 
   resource 'bigdecimal' do
@@ -140,8 +140,8 @@ class Citools < Formula
   end
 
   resource 'rexml' do
-    url 'https://rubygems.org/gems/rexml-3.4.5.gem'
-    sha256 '65533089925a7cdfd416ba865d44f5bb1d13e106a3d7f2551de678e7bcd3be24'
+    url 'https://rubygems.org/gems/rexml-3.4.6.gem'
+    sha256 '258473526af7df4e357fab235c778de0eec86c8914ca6e3ea494a72295c48a10'
   end
 
   resource 'csv' do
