@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.37.3',
-      revision: '54faec7d01944b80bee6da091a1c7f844c3e9979'
+      tag: '1.37.4',
+      revision: '36a2e9c59e33af1a2c35102a2a636b46d0bb3e7b'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
@@ -27,8 +27,8 @@ class Githubbuild < Formula
   end
 
   resource 'psych' do
-    url 'https://rubygems.org/gems/psych-5.5.2.gem'
-    sha256 '9d6a247a4e709011ad065b91116478c658b552c0211348b1d5f35cf9098580ec'
+    url 'https://rubygems.org/gems/psych-5.5.4.gem'
+    sha256 '9f7100b448b06a7950bc71b73af5ebf0ba46554822b13402fa9bdebe9c5b0c95'
   end
 
   resource 'base64' do
@@ -37,8 +37,8 @@ class Githubbuild < Formula
   end
 
   resource 'bigdecimal' do
-    url 'https://rubygems.org/gems/bigdecimal-4.1.3.gem'
-    sha256 '61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66'
+    url 'https://rubygems.org/gems/bigdecimal-4.1.4.gem'
+    sha256 '786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593'
   end
 
   resource 'concurrent-ruby' do
@@ -62,8 +62,8 @@ class Githubbuild < Formula
   end
 
   resource 'json' do
-    url 'https://rubygems.org/gems/json-3.2.0.gem'
-    sha256 '4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87'
+    url 'https://rubygems.org/gems/json-3.3.0.gem'
+    sha256 '94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a'
   end
 
   resource 'logger' do
@@ -87,8 +87,8 @@ class Githubbuild < Formula
   end
 
   resource 'uri' do
-    url 'https://rubygems.org/gems/uri-1.1.2.gem'
-    sha256 '89292e98eabbef6248b0a0ed5e7e398e152f83f17560023a6d94a7f492b169fb'
+    url 'https://rubygems.org/gems/uri-1.1.3.gem'
+    sha256 '7b986f923a60080ee7ca286604c8649f22a9f29a96792e1d18e72fab40cef1bc'
   end
 
   resource 'csv' do
@@ -107,8 +107,8 @@ class Githubbuild < Formula
   end
 
   resource 'date' do
-    url 'https://rubygems.org/gems/date-3.6.0.gem'
-    sha256 '18ac945c4e24ebd93534f8eab8c2fd8c5604b3e977105b3798d62a1e8d27b580'
+    url 'https://rubygems.org/gems/date-3.7.0.gem'
+    sha256 '8676f1f164308c4c8f93d7123559f3b7ac05663e91d19787b1b511d7fa78cbd0'
   end
 
   resource 'stringio' do
@@ -119,8 +119,8 @@ class Githubbuild < Formula
   on_linux do
     on_arm do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.2.0-aarch64-linux-gnu.gem'
-        sha256 '8b39a2c36d3bf2b377eddf9668bedbb814a40a7b753cc7f1eb2d59aa4dd23bfb'
+        url 'https://rubygems.org/gems/prism-2.3.0-aarch64-linux-gnu.gem'
+        sha256 'ff27b3b05bed81018e58ea5f2ecf581105e1e674364317e917546146d559a4d6'
       end
     end
   end
@@ -128,8 +128,8 @@ class Githubbuild < Formula
   on_macos do
     on_arm do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.2.0-arm64-darwin.gem'
-        sha256 'df4b99c09e5e5289c7208ac32fd2fa0b92a86abc921a216993374f21c17696dd'
+        url 'https://rubygems.org/gems/prism-2.3.0-arm64-darwin.gem'
+        sha256 'eb3e9d3553ab777df9551da6f98490b5235f3823ad42dc8704a58c007bd32c04'
       end
     end
   end
@@ -137,8 +137,8 @@ class Githubbuild < Formula
   on_macos do
     on_intel do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.2.0-x86_64-darwin.gem'
-        sha256 '18459993aac1540c74ccc1972e59b8208fb0bda2b9f4e31b836b4d3c0527be17'
+        url 'https://rubygems.org/gems/prism-2.3.0-x86_64-darwin.gem'
+        sha256 '0d4c420f30979e0f4596f154627b8b869df1e0a01676887059185c227463ab78'
       end
     end
   end
@@ -146,8 +146,8 @@ class Githubbuild < Formula
   on_linux do
     on_intel do
       resource 'prism' do
-        url 'https://rubygems.org/gems/prism-2.2.0-x86_64-linux-gnu.gem'
-        sha256 'be8d63b7769a6c0fe78a17768f42ac9d1a747cb138dc1ea2440c7216e7969eaf'
+        url 'https://rubygems.org/gems/prism-2.3.0-x86_64-linux-gnu.gem'
+        sha256 'c8773b11d91c60c8dd93d5933fe964cea754b0450dfa968456fa559bb8653839'
       end
     end
   end

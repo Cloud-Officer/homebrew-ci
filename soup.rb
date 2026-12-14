@@ -4,8 +4,8 @@ class Soup < Formula
   desc 'Software of Unknown Provenance'
   homepage 'https://github.com/Cloud-Officer/soup'
   url 'https://github.com/Cloud-Officer/soup.git',
-      tag: '1.11.1',
-      revision: 'f806c0ba1bb63130bb7b066764cd28e1dbf53826'
+      tag: '1.11.2',
+      revision: 'fb93fe3dc2a29015a1237ba25f3e8934d32629ee'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/soup.git'
 
@@ -17,8 +17,8 @@ class Soup < Formula
   end
 
   resource 'json' do
-    url 'https://rubygems.org/gems/json-3.2.0.gem'
-    sha256 '4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87'
+    url 'https://rubygems.org/gems/json-3.3.0.gem'
+    sha256 '94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a'
   end
 
   on_linux do
@@ -108,8 +108,8 @@ class Soup < Formula
   end
 
   resource 'bigdecimal' do
-    url 'https://rubygems.org/gems/bigdecimal-4.1.3.gem'
-    sha256 '61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66'
+    url 'https://rubygems.org/gems/bigdecimal-4.1.4.gem'
+    sha256 '786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593'
   end
 
   resource 'tty-color' do
