@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.37.4',
-      revision: '36a2e9c59e33af1a2c35102a2a636b46d0bb3e7b'
+      tag: '1.37.5',
+      revision: 'df8af35a3a737bd96b560f372d81a92830a5d5fb'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
@@ -62,8 +62,8 @@ class Githubbuild < Formula
   end
 
   resource 'json' do
-    url 'https://rubygems.org/gems/json-3.3.0.gem'
-    sha256 '94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a'
+    url 'https://rubygems.org/gems/json-3.3.1.gem'
+    sha256 '004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04'
   end
 
   resource 'logger' do
@@ -112,8 +112,8 @@ class Githubbuild < Formula
   end
 
   resource 'stringio' do
-    url 'https://rubygems.org/gems/stringio-3.2.0.gem'
-    sha256 'c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1'
+    url 'https://rubygems.org/gems/stringio-3.2.3.gem'
+    sha256 'a1efa290dd9230be713d21ea2108c34683e18b9a3e1a35c0dda62d9cda760be3'
   end
 
   on_linux do

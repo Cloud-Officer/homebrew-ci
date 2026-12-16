@@ -4,8 +4,8 @@ class Citools < Formula
   desc 'Continuous Integration tools'
   homepage 'https://github.com/Cloud-Officer/ci-tools'
   url 'https://github.com/Cloud-Officer/ci-tools.git',
-      tag: '1.16.1',
-      revision: 'e0a95c45b588a83c643d3cd7aa60e2c2fca6ad4e'
+      tag: '1.16.2',
+      revision: '9479261891850e696da1b904ac6f018b15258baf'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/ci-tools.git'
 
@@ -40,8 +40,8 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-cloudwatchlogs' do
-    url 'https://rubygems.org/gems/aws-sdk-cloudwatchlogs-1.181.0.gem'
-    sha256 '3e0a3c921954a09c26cfe3460be00a942779834d2a5a07861a3ab493e947f76c'
+    url 'https://rubygems.org/gems/aws-sdk-cloudwatchlogs-1.182.0.gem'
+    sha256 'eace9ddc9547c965499d7c6f020288a33d67669bd3177cd9f72d208a0374eb55'
   end
 
   resource 'aws-sdk-codedeploy' do
@@ -55,8 +55,8 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-ec2' do
-    url 'https://rubygems.org/gems/aws-sdk-ec2-1.680.0.gem'
-    sha256 '30507a9d1179bcc3b13b890376ff04f39a860dd6313c303a4cfc4ff6e62fa6f3'
+    url 'https://rubygems.org/gems/aws-sdk-ec2-1.681.0.gem'
+    sha256 'a57f91f69abe79b587022b033a911939c0b82c47f1567e558c90b89e1dd08008'
   end
 
   resource 'aws-sdk-elasticloadbalancingv2' do
@@ -75,18 +75,18 @@ class Citools < Formula
   end
 
   resource 'aws-sdk-lambda' do
-    url 'https://rubygems.org/gems/aws-sdk-lambda-1.220.0.gem'
-    sha256 'f3bc26870deab60a96eff26bfd8567bb6ecf44ab5c9731272b7673643fa99c4e'
+    url 'https://rubygems.org/gems/aws-sdk-lambda-1.221.0.gem'
+    sha256 '492f1a5c4038e7c8064870cca870efddbae355836ff5f57967b69ae176928106'
   end
 
   resource 'aws-sdk-sns' do
-    url 'https://rubygems.org/gems/aws-sdk-sns-1.134.0.gem'
-    sha256 '82c0f1e39c97d8ef3697d213f20c81f12fa4b94bc57289a3aa7b9a805e3fc0c1'
+    url 'https://rubygems.org/gems/aws-sdk-sns-1.135.0.gem'
+    sha256 'baa2fad838db35caf091ac3b543eef14c7fc3e9e42c70b3a432c02b3d0f2d5e0'
   end
 
   resource 'aws-sdk-ssm' do
-    url 'https://rubygems.org/gems/aws-sdk-ssm-1.238.0.gem'
-    sha256 '62ddfa77c57025cfdf8e1c890031bcaf14ccef58d11bb9f20d1ae6b66fa273e6'
+    url 'https://rubygems.org/gems/aws-sdk-ssm-1.239.0.gem'
+    sha256 '979e0d0b91146db111a915b72120a890e943be86fe1abbcdf5930cf2c2b06087'
   end
 
   resource 'base64' do
@@ -120,8 +120,8 @@ class Citools < Formula
   end
 
   resource 'aws-partitions' do
-    url 'https://rubygems.org/gems/aws-partitions-1.1320.0.gem'
-    sha256 'dcb9ab51367b2a6147d0389f591bd274843a355264666c27328b62a1f2eaf0a5'
+    url 'https://rubygems.org/gems/aws-partitions-1.1322.0.gem'
+    sha256 'cd18483ed70a0f036de9c34ffeef67d82bf854d497dc224d272a8d811431e7ca'
   end
 
   resource 'bigdecimal' do
@@ -140,8 +140,8 @@ class Citools < Formula
   end
 
   resource 'rexml' do
-    url 'https://rubygems.org/gems/rexml-3.4.7.gem'
-    sha256 'b54f660eccf6bde386725e01292b2e9552d522a14750021034656444b8f31618'
+    url 'https://rubygems.org/gems/rexml-3.4.8.gem'
+    sha256 'bea035564803d2b68ec88d389c0adfc04f425ce1367b10e50b6eda70622ad5ee'
   end
 
   resource 'csv' do
