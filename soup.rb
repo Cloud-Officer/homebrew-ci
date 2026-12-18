@@ -4,8 +4,8 @@ class Soup < Formula
   desc 'Software of Unknown Provenance'
   homepage 'https://github.com/Cloud-Officer/soup'
   url 'https://github.com/Cloud-Officer/soup.git',
-      tag: '1.11.4',
-      revision: 'b828535eb240c4caf8683b35ab2514e9437c9b88'
+      tag: '1.11.5',
+      revision: '9a595c562cc71ca3c2cc2b523aa4b38c618b8119'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/soup.git'
 

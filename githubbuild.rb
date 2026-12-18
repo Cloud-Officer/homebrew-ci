@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.37.5',
-      revision: 'df8af35a3a737bd96b560f372d81a92830a5d5fb'
+      tag: '1.37.6',
+      revision: 'c8517bc645ee8e74228aea7d07be10617c284d1c'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
@@ -27,8 +27,8 @@ class Githubbuild < Formula
   end
 
   resource 'psych' do
-    url 'https://rubygems.org/gems/psych-5.5.4.gem'
-    sha256 '9f7100b448b06a7950bc71b73af5ebf0ba46554822b13402fa9bdebe9c5b0c95'
+    url 'https://rubygems.org/gems/psych-5.5.5.gem'
+    sha256 'd5ede8f0b49d8793e0402ddff343dbe891304a98073ddecad03c4117920ae885'
   end
 
   resource 'base64' do
@@ -87,8 +87,8 @@ class Githubbuild < Formula
   end
 
   resource 'uri' do
-    url 'https://rubygems.org/gems/uri-1.1.3.gem'
-    sha256 '7b986f923a60080ee7ca286604c8649f22a9f29a96792e1d18e72fab40cef1bc'
+    url 'https://rubygems.org/gems/uri-1.1.4.gem'
+    sha256 '06e7fcaad4d0798128e6e083cd41f73fcfcc2e287b69bbcdabd8a61b01dc5099'
   end
 
   resource 'csv' do
@@ -107,8 +107,8 @@ class Githubbuild < Formula
   end
 
   resource 'date' do
-    url 'https://rubygems.org/gems/date-3.7.0.gem'
-    sha256 '8676f1f164308c4c8f93d7123559f3b7ac05663e91d19787b1b511d7fa78cbd0'
+    url 'https://rubygems.org/gems/date-3.7.1.gem'
+    sha256 '43ee12d968755d823e88b146f226e4d82895988d213aeb3bba7b2583b5e9ded7'
   end
 
   resource 'stringio' do
