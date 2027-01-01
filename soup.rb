@@ -4,8 +4,8 @@ class Soup < Formula
   desc 'Software of Unknown Provenance'
   homepage 'https://github.com/Cloud-Officer/soup'
   url 'https://github.com/Cloud-Officer/soup.git',
-      tag: '1.11.5',
-      revision: '9a595c562cc71ca3c2cc2b523aa4b38c618b8119'
+      tag: '1.11.6',
+      revision: 'b7218b4d15b8121ead6608cc3ff0998673b5b4a3'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/soup.git'
 
@@ -17,15 +17,15 @@ class Soup < Formula
   end
 
   resource 'json' do
-    url 'https://rubygems.org/gems/json-3.3.1.gem'
-    sha256 '004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04'
+    url 'https://rubygems.org/gems/json-3.3.2.gem'
+    sha256 'c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759'
   end
 
   on_linux do
     on_arm do
       resource 'nokogiri' do
-        url 'https://rubygems.org/gems/nokogiri-1.19.7-aarch64-linux-gnu.gem'
-        sha256 '8f5e15d299602456406e1f03a9f3456cceb33a0722811e818d2ee2214eb4c84a'
+        url 'https://rubygems.org/gems/nokogiri-1.20.0-aarch64-linux-gnu.gem'
+        sha256 '373f9d2e4cae6369758d952cde1b148152d1f154870a8e0ca9e7d642c02dab26'
       end
     end
   end
@@ -33,8 +33,8 @@ class Soup < Formula
   on_macos do
     on_arm do
       resource 'nokogiri' do
-        url 'https://rubygems.org/gems/nokogiri-1.19.7-arm64-darwin.gem'
-        sha256 'f27d7f25f4873fbc3aa35a2cc2fb680c98555fec1925348da439d0869d541142'
+        url 'https://rubygems.org/gems/nokogiri-1.20.0-arm64-darwin.gem'
+        sha256 '754e5efe015fe36479de7199f6d52d9c4a8fe948307bdb132079bdae74c7a56a'
       end
     end
   end
@@ -42,8 +42,8 @@ class Soup < Formula
   on_macos do
     on_intel do
       resource 'nokogiri' do
-        url 'https://rubygems.org/gems/nokogiri-1.19.7-x86_64-darwin.gem'
-        sha256 '508e81e8c5f84aaa240dce981bf1c43faae60808726f0ce7024ee92effc5cafe'
+        url 'https://rubygems.org/gems/nokogiri-1.20.0-x86_64-darwin.gem'
+        sha256 'c1a2e40200ff7b4537e183afe944ecd175afc4b743cb3e3f1adcb01d7f9f3f79'
       end
     end
   end
@@ -51,8 +51,8 @@ class Soup < Formula
   on_linux do
     on_intel do
       resource 'nokogiri' do
-        url 'https://rubygems.org/gems/nokogiri-1.19.7-x86_64-linux-gnu.gem'
-        sha256 '25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b'
+        url 'https://rubygems.org/gems/nokogiri-1.20.0-x86_64-linux-gnu.gem'
+        sha256 '541725837c5a65f43346eb557b2df7b4dbb5f30957c8b8d762fdcb2c1e513f56'
       end
     end
   end
@@ -63,8 +63,8 @@ class Soup < Formula
   end
 
   resource 'parallel' do
-    url 'https://rubygems.org/gems/parallel-2.3.0.gem'
-    sha256 'f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f'
+    url 'https://rubygems.org/gems/parallel-2.3.1.gem'
+    sha256 '3cec4d2f5dadff562e50599f1f36cab8742e14c346bfc6404fbf645369532bca'
   end
 
   resource 'tty-prompt' do
@@ -78,8 +78,8 @@ class Soup < Formula
   end
 
   resource 'csv' do
-    url 'https://rubygems.org/gems/csv-3.3.7.gem'
-    sha256 '15a3f16f6628da8664d455eb634e7f22031bcf53044923caf56975109e71b9f8'
+    url 'https://rubygems.org/gems/csv-3.4.0.gem'
+    sha256 'b5f6653536dc787c8c8b9fe10ca6b8b9d2a8382ff93ee147662b3a085c7a21b2'
   end
 
   resource 'mini_mime' do

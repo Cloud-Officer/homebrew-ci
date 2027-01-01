@@ -4,8 +4,8 @@ class Githubbuild < Formula
   desc 'GitHub build file generator'
   homepage 'https://github.com/Cloud-Officer/github-build'
   url 'https://github.com/Cloud-Officer/github-build.git',
-      tag: '1.37.6',
-      revision: 'c8517bc645ee8e74228aea7d07be10617c284d1c'
+      tag: '1.37.7',
+      revision: '30074b35dbd2d71d5341e58c0bd85da80801231c'
   license 'MIT'
   head 'https://github.com/Cloud-Officer/github-build.git'
 
@@ -52,8 +52,8 @@ class Githubbuild < Formula
   end
 
   resource 'drb' do
-    url 'https://rubygems.org/gems/drb-2.3.0.gem'
-    sha256 'f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118'
+    url 'https://rubygems.org/gems/drb-2.3.2.gem'
+    sha256 '14c535ddc25c0a3eebace5b61d30697bd55762d6accf53fa95bca18109e318ef'
   end
 
   resource 'i18n' do
@@ -62,8 +62,8 @@ class Githubbuild < Formula
   end
 
   resource 'json' do
-    url 'https://rubygems.org/gems/json-3.3.1.gem'
-    sha256 '004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04'
+    url 'https://rubygems.org/gems/json-3.3.2.gem'
+    sha256 'c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759'
   end
 
   resource 'logger' do
@@ -92,8 +92,8 @@ class Githubbuild < Formula
   end
 
   resource 'csv' do
-    url 'https://rubygems.org/gems/csv-3.3.7.gem'
-    sha256 '15a3f16f6628da8664d455eb634e7f22031bcf53044923caf56975109e71b9f8'
+    url 'https://rubygems.org/gems/csv-3.4.0.gem'
+    sha256 'b5f6653536dc787c8c8b9fe10ca6b8b9d2a8382ff93ee147662b3a085c7a21b2'
   end
 
   resource 'mini_mime' do
@@ -114,6 +114,11 @@ class Githubbuild < Formula
   resource 'stringio' do
     url 'https://rubygems.org/gems/stringio-3.2.3.gem'
     sha256 'a1efa290dd9230be713d21ea2108c34683e18b9a3e1a35c0dda62d9cda760be3'
+  end
+
+  resource 'prism' do
+    url 'https://rubygems.org/gems/prism-2.3.0.gem'
+    sha256 '1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3'
   end
 
   on_linux do
