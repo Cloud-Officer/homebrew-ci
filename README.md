@@ -64,7 +64,7 @@ brew list --versions cloud-officer/ci/<formula>
 
 This formula installs the following tools:
 
-* brew-resources (generate Homebrew resource stanzas from a Gemfile)
+* brew-resources (generate Homebrew resource stanzas from a Gemfile and its Gemfile.lock)
 * cycle-keys (rotate AWS access keys)
 * deploy (deployment tool)
 * encrypt-logs (encrypt logs)
